@@ -1,0 +1,4 @@
+runtime/
+execucoes/
+__pycache__/
+resultado.json
